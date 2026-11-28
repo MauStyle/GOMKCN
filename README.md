@@ -22,6 +22,3 @@ python run-ENZYMES.py
 
 ## Citation
 M. Wang et al., "GOMKCN: Substructure-Learnable Graph Disentangled Representation via Optimal Matching Kernels," in IEEE Transactions on Neural Networks and Learning Systems, doi: 10.1109/TNNLS.2026.3751783.
-
-## Acknowledgments
-Thanks to the authors of the academic papers on kerGNN, RWK<sup>+</sup>CN, and GKNN, as well as the developers of the software platforms PyG, TUDataset, and torch-linear-assignment. Their research and tools have provided invaluable reference and assistance for the implementation of this project.
